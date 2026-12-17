@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Buy Paints Online | Mercury Paint</title>
+    <link rel="stylesheet" href="style.css?v=20261216-checkout2">
+</head>
+
+<body id="home">
+    <svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+        <symbol id="bag" viewBox="0 0 24 24">
+            <path d="M4 7h16l1 14H3ZM8 9V6a4 4 0 018 0v3" />
+        </symbol>
+        <symbol id="heart" viewBox="0 0 24 24">
+            <path d="M12 21 3 12C-3 4 7-1 12 6 17-1 27 4 21 12Z" />
+        </symbol>
+        <symbol id="lens" viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="7.5" />
+            <path d="m16 16 6 6" />
+        </symbol>
+        <symbol id="arrow" viewBox="0 0 24 24">
+            <path d="M3 12h18m-7-7 7 7-7 7" />
+        </symbol>
+    </svg>
+    <div class="notice">Free pickup in Brooklyn <i></i> Free shipping</div>
+    <header>
+        <a class="logo" href="#home"><img src="logo.png" alt="Buy Paints Online"></a>
+        <nav><a href="#shop">Shop paint</a><a href="#about">About us</a><a href="#faq">FAQ</a><a
+                href="#contact">Contact</a></nav>
+        <div class="actions">
+            <button aria-label="Search paint" onclick="searchShop()"><svg>
+                    <use href="#lens" />
+                </svg></button>
+            <button id="favorites" aria-label="Saved paints" onclick="savedOnly()"><svg>
+                    <use href="#heart" />
+                </svg></button>
+            <button class="primary" id="cart" onclick="openCart()"><svg>
+                    <use href="#bag" />
+                </svg>Cart <b id="count">0</b></button>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <img src="room.jpg" alt="Living room with a sunlit painted wall and leather sofa">
+            <div class="copy"><small>Exclusively Mercury Paint</small>
+                <h1>Find your<br>perfect color.</h1>
+                <p>Shop interior paints, exterior finishes and primers for every room and every project.</p>
+                <a class="primary red" href="#shop">Shop all paint <svg>
+                        <use href="#arrow" />
+                    </svg></a>
+            </div>
+        </section>
+        <section id="color-studio" aria-labelledby="studio-title">
+            <div class="studio-heading"><small>Mercury color studio</small>
+                <h2 id="studio-title" tabindex="-1">See your color clearly.</h2>
+                <p>Explore Mercury's published colors, then choose a shade with your paint below.</p>
+            </div>
+            <div class="studio-grid">
+                <div class="color-browser"><label for="color-collection">Color collection</label><select
+                        id="color-collection">
+                        <option>Designer</option>
+                        <option>House paint</option>
+                        <option>Industrial</option>
+                    </select>
+                    <label class="color-search" for="color-query">Find a color<input id="color-query" type="search"
+                            placeholder="Try Linen White or Blue"></label>
+                    <p id="color-results" class="muted" aria-live="polite"></p>
+                    <div id="tones" aria-label="Mercury paint colors"></div>
+                </div>
+                <div class="preview-panel">
+                    <div class="preview-title">
+                        <div><span class="brand" id="shade-collection"></span>
+                            <h3 id="shade" aria-live="polite"></h3>
+                        </div><span class="preview-tag">Wall preview</span>
+                    </div>
+                    <div class="room-preview" id="room-preview" role="img"
+                        aria-label="Illustrative room with the selected wall color">
+                        <svg viewBox="0 0 720 450" aria-hidden="true">
+                            <defs>
+                                <linearGradient id="daylight">
+                                    <stop stop-color="#fff" stop-opacity=".16" />
+                                    <stop offset="1" stop-color="#fff" stop-opacity="0" />
+                                </linearGradient>
+                            </defs>
+                            <path class="preview-wall" d="M0 0h720v350H0z" />
+                            <path fill="url(#daylight)" d="M0 0h720v350H0z" />
+                            <path fill="#b9a58d" d="M0 350h720v100H0z" />
+                            <path stroke="#a28d75" stroke-width="2"
+                                d="M0 400h720M120 350l-35 100m195-100-12 100m190-100 20 100m160-100 45 100" />
+                            <path fill="#faf8f2" d="M0 338h720v12H0z" />
+                            <rect x="475" y="45" width="170" height="205" fill="#faf8f2" />
+                            <rect x="485" y="55" width="150" height="185" fill="#d6e5e9" />
+                            <path stroke="#faf8f2" stroke-width="9" d="M560 55v185m-75-94h150" />
+                            <ellipse cx="307" cy="399" rx="235" ry="23" fill="#7d6b59" opacity=".2" />
+                            <path fill="#e7ddcc" d="M80 368q30-18 80-18h320q50 0 90 18l-16 63H65z" />
+                            <rect x="142" y="248" width="296" height="100" rx="22" fill="#cec7bb" />
+                            <rect x="127" y="307" width="326" height="69" rx="15" fill="#bcb3a5" />
+                            <rect x="114" y="289" width="35" height="88" rx="12" fill="#ded7cb" />
+                            <rect x="431" y="289" width="35" height="88" rx="12" fill="#ded7cb" />
+                            <path stroke="#51483e" stroke-width="9" d="M141 375v17m300-17v17" />
+                            <rect x="165" y="266" width="64" height="55" rx="10" fill="#f1ede5"
+                                transform="rotate(-8 197 293)" />
+                            <rect x="346" y="269" width="62" height="53" rx="10" fill="#8d9385"
+                                transform="rotate(8 377 295)" />
+                            <path stroke="#756c5f" stroke-width="6" d="M72 167v190m-24 0h48" />
+                            <path fill="#f0e8d9" d="M45 129h54l20 59H25z" />
+                            <rect x="529" y="329" width="82" height="12" rx="6" fill="#6a5746" />
+                            <path stroke="#6a5746" stroke-width="7" d="M541 340v49m58-49v49" />
+                            <path fill="#e6dfd2" d="M551 307h37l-5 23h-27z" />
+                            <path fill="#59705b" d="M568 308q-34-17-15-41 22 7 15 41m3-3q-3-41 23-43 10 26-23 43" />
+                        </svg>
+                    </div>
+                    <div class="color-sample">
+                        <div id="large-swatch" aria-hidden="true"></div>
+                        <div><strong id="sample-name"></strong>
+                            <p>Flat color sample</p>
+                            <p id="sample-hex" class="muted"></p>
+                        </div>
+                    </div>
+                    <p class="preview-note">Screen approximation sampled from Mercury's color chart. Room lighting
+                        changes how color appears. Confirm your choice with a physical chip or painted sample; finish
+                        and tint availability vary.</p>
+                    <a class="chart-link" href="assets/colors/mercury-interior-chart.pdf" target="_blank"
+                        rel="noopener">View the original Mercury color chart ↗</a>
+                </div>
+            </div>
+        </section>
+        <section id="shop">
+            <div class="line">
+                <div><small>Mercury Paint</small>
+                    <h2>Paints &amp; primers</h2>
+                </div><select id="sort" aria-label="Sort products">
+                    <option>Featured</option>
+                    <option>Price: low to high</option>
+                    <option>Price: high to low</option>
+                </select>
+            </div>
+            <div class="line tools">
+                <div id="filters"></div><label><svg>
+                        <use href="#lens" />
+                    </svg><input type="search" placeholder="Search paint" aria-label="Search paint" id="query"></label>
+            </div>
+            <div id="products"></div>
+        </section>
+        <section class="info">
+            <div id="about"><small>About us</small>
+                <h2>Buy Paints Online</h2>
+                <p>We sell Mercury Paint exclusively. We help New Yorkers choose paint for the surfaces they live and
+                    work with every day. Tell us what you’re painting and how much wear it gets. We’ll help you narrow
+                    down the finish, color and amount you need.</p>
+                <div id="contact">
+                    <h3>Contact & pickup</h3>Brooklyn, NY<br>orders@buypaintsonline.example<br>(718) 555-0142<p>Choose
+                        store pickup at checkout and wait for a ready-for-pickup email before visiting. When you
+                        arrive at the store, tell the staff you’re picking up an order from Buy Paints Online.
+                        Standard shipping is free.</p>
+                </div>
+            </div>
+            <div id="faq">
+                <h2>Frequently asked questions</h2>
+                <details>
+                    <summary>Which finish should I choose?</summary>Flat gives a soft, low-glare look. Eggshell has a
+                    gentle sheen for living areas. Try satin for busy hallways and semi-gloss for trim.
+                </details>
+                <details>
+                    <summary>How much paint do I need?</summary>Multiply wall width by height, subtract doors and
+                    windows, then multiply by the number of coats. Divide by the coverage on the can and round up.
+                </details>
+                <details>
+                    <summary>Do I need a primer?</summary>New drywall, bare wood and big color changes often benefit
+                    from primer. Check the label for your surface.
+                </details>
+                <details>
+                    <summary>Will the color match my screen?</summary>Displays and lighting change how a shade looks.
+                    Test a small patch in daylight and at night before painting the entire room.
+                </details>
+                <details>
+                    <summary>Can someone else pick up my order?</summary>Contact the store with their name and order
+                    number before pickup. They’ll need the confirmation email.
+                </details>
+                <details>
+                    <summary>Can I change my order?</summary>Call with your order number as soon as possible. Once paint
+                    has been tinted, we can’t change its color.
+                </details>
+            </div>
+        </section>
+    </main>
+
+    <footer>Buy Paints Online &middot; Demo inventory, pricing and store information <a href="#home">Back to top
+            &uarr;</a></footer>
+    <dialog aria-label="Shopping bag">
+        <div class="line top">
+            <h2 id="title"></h2><button class="round" aria-label="Close" onclick="drawer.close()">&#215;</button>
+        </div>
+        <div id="items"></div>
+        <div id="summary"></div>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="catalog.js?v=20261216-checkout2"></script>
+    <script src="colors.js?v=20261216-checkout2"></script>
+    <script src="shop.js?v=20261216-checkout2"></script>
+</body>
+
+</html>
